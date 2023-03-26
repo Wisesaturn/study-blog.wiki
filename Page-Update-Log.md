@@ -1,4 +1,4 @@
-### 🤗 Page Update Log (2021-01-03 ~ )
+### 🤗 Page Update Log (2021-01-03 ~ 2021-02-14)
 #### ✔ **기본 틀 제작 및 HTML 학습** *(2022-01-03 ~ 2022-01-04)*   
   + **HTML, CSS, JS**를 다시 복습하는 동안 *React, Bootstrap, SASS(SCSS)* 개념을 공부했다. 👀    
 <br>
